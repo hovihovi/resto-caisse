@@ -8,6 +8,8 @@ export const shops = sqliteTable('shops', {
   vatRegime: text('vat_regime').notNull(),
   vatDeclarationRegime: text('vat_declaration_regime').notNull().default('simplified'),
   address: text('address').notNull(),
+  phone: text('phone'),
+  email: text('email'),
   timezone: text('timezone').notNull().default('Europe/Paris'),
   currency: text('currency').notNull().default('EUR'),
   settingsJson: text('settings_json'),

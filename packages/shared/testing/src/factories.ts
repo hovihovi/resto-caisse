@@ -28,6 +28,8 @@ export function createTestShop(overrides?: Partial<Shop>): Shop {
     vatRegime: 'deposit',
     vatDeclarationRegime: 'simplified',
     address: '1 rue du Test, 31000 Toulouse',
+    phone: null,
+    email: null,
     timezone: 'Europe/Paris',
     currency: 'EUR',
     settingsJson: null,
