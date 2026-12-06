@@ -38,6 +38,8 @@ export interface Shop {
   vatRegime: VatRegime
   vatDeclarationRegime: VatDeclarationRegime
   address: string
+  phone: string | null
+  email: string | null
   timezone: string
   currency: string
   settingsJson: string | null
